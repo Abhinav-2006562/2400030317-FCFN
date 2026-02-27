@@ -1,2 +1,0 @@
-Hi This is my Deveops Experiment-9
-I am executing git commands
